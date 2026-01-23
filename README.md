@@ -1,10 +1,5 @@
 - 👋 Hi, I’m @abm0606
-- 👀 I’m interested in ...
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
+- 👀 I’m interested in learning CS/Math and their applications in finance
+- 🌱 I’m currently learning statistic
 
-<!---
-abm0606/abm0606 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+
